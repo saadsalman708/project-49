@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+.parent {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: aliceblue;
+  padding: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+}

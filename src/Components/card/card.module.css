@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  font-family: "Roboto", sans-serif;
+
+}
+
+.cardBody {
+  width: 100%;
+  max-width: 300px;
+  height: 360px;
+  background-color: #fff;
+  border-radius: 2rem;
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 5px 10px;
+}
+
+.cardBody:hover {
+  box-shadow: rgba(0, 0, 0, 0.5) 0px 5px 15px;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardTop .cardImg {
+  overflow: hidden;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 1px #c9c8c8;
+}
+
+.cardTop .cardImg img {
+  width: 45px;
+  width: 100%;
+  border: none;
+}
+
+.cardTop button {
+  background-color: transparent;
+  color: #363636;
+  cursor: pointer;
+  border: 1px solid #b8b8b8;
+  padding: .4rem .6rem;
+  border-radius: 10px;
+  font-size: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.cardCenter {
+  display: flex;
+  flex-direction: column;
+  margin: 1.4rem 0 auto 0;
+  gap: .5rem;
+}
+
+.cardCenter .compTime {
+  display: flex;
+}
+
+.cardCenter .compTime h4 {
+  font-weight: 500;
+}
+
+.cardCenter .compTime span {
+  color: #7f7f7f;
+  font-size: .65rem;
+  font-weight: 600;
+  margin-top: 5px;
+  padding-left: 4px;
+}
+
+.cardCenter h3 {
+  font-size: 1.5rem;
+}
+
+.cardCenter .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cardCenter .tags span {
+  background-color: #dadada;
+  font-size: .8rem;
+  padding: .4rem .6rem;
+  border-radius: 6px;
+}
+
+.cardBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #c9c8c8;
+  padding-top: 1.5rem;
+}
+
+.cardBottom div {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardBottom span {
+  color: #7f7f7f;
+  font-size: .7rem;
+  font-weight: 600;
+}
+
+.cardBottom button {
+  background-color: #000;
+  color: #fff;
+  font-size: .8rem;
+  border: none;
+  border-radius: 8px;
+  padding: .6rem 1.1rem;
+  margin: auto 0;
+  cursor: pointer;
+}
